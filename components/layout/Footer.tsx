@@ -12,7 +12,7 @@ export function Footer() {
                             CazBrainGroup
                         </Link>
                         <p className={styles.description}>
-                            We are a digital transformation consultancy and software development company that provides cutting edge engineering solutions.
+                            We offer premium range of mobile app development and web development services, that make things better for all type of business.
                         </p>
                         <div className={styles.socials}>
                             <a href="#" className={styles.socialLink}><Facebook size={20} /></a>

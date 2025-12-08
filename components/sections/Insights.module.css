@@ -1,0 +1,117 @@
+.wrapper {
+    display: grid;
+    gap: 3rem;
+    align-items: center;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 2rem;
+    background-color: white;
+}
+
+.imageColumn {
+    display: flex;
+    justify-content: center;
+}
+
+.illustration {
+    width: 100%;
+    max-width: 400px;
+    height: 300px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Abstract representation of the illustration in the image */
+.codeBlock {
+    display: flex;
+    gap: 0.5rem;
+    position: absolute;
+    top: 20%;
+    left: 10%;
+}
+
+.codeBlock span {
+    background: #333;
+    color: white;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.gear {
+    width: 80px;
+    height: 80px;
+    border: 8px solid var(--muted-foreground);
+    border-radius: 50%;
+    border-style: dashed;
+    opacity: 0.2;
+}
+
+.apiLabel {
+    position: absolute;
+    bottom: 30%;
+    right: 20%;
+    background-color: var(--primary);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-weight: 800;
+}
+
+.categoryTitle {
+    color: var(--primary);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.item {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.bullet {
+    width: 8px;
+    height: 8px;
+    background-color: var(--primary);
+    margin-top: 8px;
+    flex-shrink: 0;
+}
+
+.articleTitle {
+    font-size: 1.125rem;
+    font-weight: 500;
+    color: var(--foreground);
+    line-height: 1.5;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.articleTitle:hover {
+    color: var(--primary);
+}
+
+@media (min-width: 768px) {
+    .wrapper {
+        grid-template-columns: 1fr 1fr;
+        padding: 4rem;
+    }
+
+    .categoryTitle {
+        text-align: left;
+    }
+}

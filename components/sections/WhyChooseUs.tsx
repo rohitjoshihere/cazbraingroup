@@ -4,12 +4,12 @@ import { CheckCircle2 } from "lucide-react";
 import styles from "./WhyChooseUs.module.css";
 
 const features = [
-    "Agile Development Process",
-    "Dedicated Team of Experts",
-    "On-Time Delivery",
-    "Cost-Effective Solutions",
-    "24/7 Support & Maintenance",
-    "Transparent Communication"
+    "Affordable Costing",
+    "On Time Delivery",
+    "Experienced Team",
+    "Support Management",
+    "Trusted Relationship",
+    "Premium Quality"
 ];
 
 export function WhyChooseUs() {

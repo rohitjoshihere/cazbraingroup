@@ -16,10 +16,10 @@ export function Hero() {
                         transition={{ duration: 0.5 }}
                     >
                         <h1 className={styles.title}>
-                            Transforming Ideas into <span className={styles.highlight}>Digital Reality</span>
+                            Custom Software & <span className={styles.highlight}>Mobile Application</span> Development
                         </h1>
                         <p className={styles.subtitle}>
-                            We are a top-rated mobile app development company that helps startups and enterprises build scalable and robust digital solutions.
+                            We offer premium range of mobile app development and web development services, that make things better for all type of business.
                         </p>
                         <div className={styles.ctaGroup}>
                             <Link href="/contact" className="btn btn-primary">
